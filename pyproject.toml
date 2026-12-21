@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "core-log-tailer"
+version = "0.4.7"
+description = "Lightweight Python CLI utility (21a967) for log tailer with clean stdout formatting."
+authors = [{ name = "hcooper-code" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+log-tailer = "log_tailer.cli:main"
