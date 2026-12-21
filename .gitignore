@@ -1,0 +1,13 @@
+# hcooper-code local ignores (21a967)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+*.log
+.coverage
+.ruff_cache/
